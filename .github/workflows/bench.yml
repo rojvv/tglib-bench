@@ -24,6 +24,7 @@ on:
           - 13_mtflute
           - 14_laragram
           - 15_miniproto
+          - 16_auragram
         required: true
 
 permissions:
@@ -476,3 +477,24 @@ jobs:
 
           cd ../
           ./_commit.sh
+
+  # 16_auragram
+  auragram:
+    if: github.event.inputs.library == '16_auragram' || github.event.inputs.library == 'All'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - run: cargo build --release --locked
+        working-directory: 16_auragram
+
+      - run: ./target/release/bench-auragram
+        working-directory: 16_auragram
+        env:
+          API_ID: ${{ secrets.API_ID }}
+          API_HASH: ${{ secrets.API_HASH }}
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN_16 }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          MESSAGE_LINK: ${{ secrets.MESSAGE_LINK }}
+
+      - run: ./_commit.sh
