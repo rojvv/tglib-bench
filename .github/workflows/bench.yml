@@ -24,6 +24,7 @@ on:
           - 13_mtflute
           - 14_laragram
           - 15_miniproto
+          - 17_grammers
         required: true
 
 permissions:
@@ -476,3 +477,24 @@ jobs:
 
           cd ../
           ./_commit.sh
+
+  # 17_grammers
+  grammers:
+    if: github.event.inputs.library == '17_grammers' || github.event.inputs.library == 'All'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - run: cargo build --release --locked
+        working-directory: 17_grammers
+
+      - run: ./target/release/bench-grammers
+        working-directory: 17_grammers
+        env:
+          API_ID: ${{ secrets.API_ID }}
+          API_HASH: ${{ secrets.API_HASH }}
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN_17 }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          MESSAGE_LINK: ${{ secrets.MESSAGE_LINK }}
+
+      - run: ./_commit.sh
