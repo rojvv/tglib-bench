@@ -463,9 +463,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10.3.0
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: "3.13"
+          python-version: "3.15"
           enable-cache: true
           cache-dependency-glob: 15_miniproto/uv.lock
 
