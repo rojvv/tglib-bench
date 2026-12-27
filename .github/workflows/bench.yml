@@ -492,8 +492,7 @@ jobs:
         working-directory: 16_grammers
         env:
           API_ID: ${{ secrets.API_ID }}
-          API_HASH: ${{ secrets.API_HASH }}
-          BOT_TOKEN: ${{ secrets.BOT_TOKEN_16 }}
+          AUTH_STRING: ${{ secrets.AUTH_STRING_16 }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
           MESSAGE_LINK: ${{ secrets.MESSAGE_LINK }}
 
