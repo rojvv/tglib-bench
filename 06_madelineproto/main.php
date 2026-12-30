@@ -38,14 +38,17 @@ if (file_exists(__DIR__ . "/vendor/autoload.php")) {
 use danog\MadelineProto\API;
 use danog\MadelineProto\EventHandler\Message;
 use danog\MadelineProto\LocalFile;
-use Webmozart\Assert\Assert;
+use Revolt\EventLoop;
 
 // This is a short-lived benchmark process. Force a full instance so uploads do
 // not stream local file chunks through MadelineProto's callback IPC daemon.
 $_GET['MadelineSelfRestart'] = $_GET['MadelineSelfRestart'] ?? '1';
 
-Assert::true(extension_loaded('uv'), "The uv extension is required for maximum performance");
-Assert::true(opcache_get_status(false)['jit']['enabled'], "JIT is required for maximum performance");
+// The official image uses native Revolt instead of ext-uv and disables JIT.
+// Report the runtime configuration without rejecting these upstream defaults.
+$opcacheStatus = function_exists('opcache_get_status') ? opcache_get_status(false) : false;
+echo "Event loop driver: " . get_class(EventLoop::getDriver()) . "\n";
+echo "JIT: " . (($opcacheStatus['jit']['on'] ?? false) ? 'enabled' : 'disabled') . "\n";
 
 /**
  * required environment variables
