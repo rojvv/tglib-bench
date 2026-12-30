@@ -25,6 +25,7 @@ on:
           - 14_laragram
           - 15_miniproto
           - 16_grammers
+          - 17_vaegram
         required: true
 
 permissions:
@@ -498,3 +499,23 @@ jobs:
           MESSAGE_LINK: ${{ secrets.MESSAGE_LINK }}
 
       - run: ./_commit.sh
+
+  # 17_vaegram
+  vaegram:
+    if: github.event.inputs.library == '17_vaegram' || github.event.inputs.library == 'All'
+    runs-on: ubuntu-latest
+    env:
+      API_ID: ${{ secrets.API_ID }}
+      API_HASH: ${{ secrets.API_HASH }}
+      AUTH_STRING: ${{ secrets.AUTH_STRING_17 }}
+      MESSAGE_LINK: ${{ secrets.MESSAGE_LINK }}
+      CHAT_ID: ${{ secrets.CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - run: |
+          cd 17_vaegram/
+          cargo run --release --locked
+
+          cd ../
+          ./_commit.sh
