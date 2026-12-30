@@ -1,6 +1,7 @@
 services:
   main.php:
     build: .
+    user: "${BENCH_UID:-1000}:${BENCH_GID:-1000}"
     volumes:
       - ./:/src
     env_file: .env
