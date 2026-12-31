@@ -51,6 +51,6 @@ async fn main() -> Result<()> {
     app.send_document(chat_id, path).await?;
     let uploaded = start.elapsed().as_secs_f64();
 
-    std::fs::write("results.json", json!([size, [0.0, downloaded, uploading, uploaded], "0.5.0"]).to_string())?;
+    std::fs::write("results.json", json!([size, [0.0, downloaded, uploading, uploaded], "0.5.1"]).to_string())?;
     Ok(())
 }
