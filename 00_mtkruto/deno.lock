@@ -2,11 +2,11 @@
   "version": "5",
   "specifiers": {
     "jsr:@mtkruto/ige-native@0.1": "0.1.0",
-    "jsr:@mtkruto/mtkruto@0.216": "0.216.0",
-    "jsr:@roj/tgcrypto@1.0.3": "1.0.3",
+    "jsr:@mtkruto/mtkruto@0.226": "0.226.0",
+    "jsr:@roj/tgcrypto@1.0.4": "1.0.4",
     "jsr:@std/assert@1": "1.0.19",
     "jsr:@std/assert@1.0.19": "1.0.19",
-    "jsr:@std/async@1.5.0": "1.5.0",
+    "jsr:@std/async@1.5.1": "1.5.1",
     "jsr:@std/bytes@1.0.6": "1.0.6",
     "jsr:@std/bytes@^1.0.6": "1.0.6",
     "jsr:@std/cache@0.2.4": "0.2.4",
@@ -17,17 +17,17 @@
     "jsr:@std/internal@^1.0.14": "1.0.14",
     "jsr:@std/io@0.225.3": "0.225.3",
     "jsr:@std/media-types@1.1.0": "1.1.0",
-    "jsr:@std/net@1.0.6": "1.0.6",
+    "jsr:@std/net@1.0.7": "1.0.7",
     "jsr:@std/path@1.1.6": "1.1.6",
-    "jsr:@std/streams@1.1.2": "1.1.2",
+    "jsr:@std/streams@1.2.0": "1.2.0",
     "npm:envalid@8": "8.1.0"
   },
   "jsr": {
     "@mtkruto/ige-native@0.1.0": {
       "integrity": "eb156d9ca0584c0f87e2dcc9968d47c17afefce05201b7f05a1b17f17583ecb2"
     },
-    "@mtkruto/mtkruto@0.216.0": {
-      "integrity": "be543ce6877bda0debc65a2eaa25c6dd50109e275f1483d940cc7bc00007be73",
+    "@mtkruto/mtkruto@0.226.0": {
+      "integrity": "2464f0208681e73ec700a2f9f65b5099111aa6fa0b06529ead8ffe1f894da1a3",
       "dependencies": [
         "jsr:@roj/tgcrypto",
         "jsr:@std/assert@1.0.19",
@@ -44,8 +44,8 @@
         "jsr:@std/streams"
       ]
     },
-    "@roj/tgcrypto@1.0.3": {
-      "integrity": "7e4dee46aa7a74b1c4609c654d3d9b14edb41c84f9d69c1cf2c4c607bccd0007"
+    "@roj/tgcrypto@1.0.4": {
+      "integrity": "7b2a5c009fe1690abf7cdcb53889712834985e8e2b57da23f8d495a664651636"
     },
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
@@ -53,8 +53,8 @@
         "jsr:@std/internal@^1.0.12"
       ]
     },
-    "@std/async@1.5.0": {
-      "integrity": "4c1f22d287a17ad7d8643b1952bc5a4d21e5d8b68dc8c20d8268eecc69096e82"
+    "@std/async@1.5.1": {
+      "integrity": "c82455dc70cab29a0adf3ac8075db934785bffdd3902af5afcf25d21a74cfd86"
     },
     "@std/bytes@1.0.6": {
       "integrity": "f6ac6adbd8ccd99314045f5703e23af0a68d7f7e58364b47d2c7f408aeb5820a"
@@ -80,8 +80,8 @@
     "@std/media-types@1.1.0": {
       "integrity": "c9d093f0c05c3512932b330e3cc1fe1d627b301db33a4c2c2185c02471d6eaa4"
     },
-    "@std/net@1.0.6": {
-      "integrity": "110735f93e95bb9feb95790a8b1d1bf69ec0dc74f3f97a00a76ea5efea25500c"
+    "@std/net@1.0.7": {
+      "integrity": "e0b995738cfe2ed56f64591d400e55f143cff164efd690343f2deb4cf4d06d86"
     },
     "@std/path@1.1.6": {
       "integrity": "c68485c2a4dfbb5ae3cc74fae4e8c4e5d874cf8a8ed12927917235c758b46cbe",
@@ -89,8 +89,8 @@
         "jsr:@std/internal@^1.0.14"
       ]
     },
-    "@std/streams@1.1.2": {
-      "integrity": "0249bf9b78a999f57032ca4d8e7ccaa57579090242640b35ddc948fbb745d3af",
+    "@std/streams@1.2.0": {
+      "integrity": "256b934254778f2bf45f5713b934209ff29e9b4b7fd4ec095219966813758c5f",
       "dependencies": [
         "jsr:@std/bytes@^1.0.6"
       ]
@@ -110,7 +110,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@mtkruto/ige-native@0.1",
-      "jsr:@mtkruto/mtkruto@0.216",
+      "jsr:@mtkruto/mtkruto@0.226",
       "jsr:@std/assert@1",
       "npm:envalid@8"
     ]
