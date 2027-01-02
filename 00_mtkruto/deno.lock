@@ -1,8 +1,8 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@mtkruto/ige-native@0.1": "0.1.0",
-    "jsr:@mtkruto/mtkruto@0.226": "0.226.0",
+    "jsr:@mtkruto/ige-native@~0.1.1": "0.1.1",
+    "jsr:@mtkruto/mtkruto@~0.226.1": "0.226.1",
     "jsr:@roj/tgcrypto@1.0.4": "1.0.4",
     "jsr:@std/assert@1": "1.0.19",
     "jsr:@std/assert@1.0.19": "1.0.19",
@@ -23,11 +23,11 @@
     "npm:envalid@8": "8.1.0"
   },
   "jsr": {
-    "@mtkruto/ige-native@0.1.0": {
-      "integrity": "eb156d9ca0584c0f87e2dcc9968d47c17afefce05201b7f05a1b17f17583ecb2"
+    "@mtkruto/ige-native@0.1.1": {
+      "integrity": "cc26bd590055182bcc556e6ae3866d4e6df715764e5ef6ec2870269b9707f2c9"
     },
-    "@mtkruto/mtkruto@0.226.0": {
-      "integrity": "2464f0208681e73ec700a2f9f65b5099111aa6fa0b06529ead8ffe1f894da1a3",
+    "@mtkruto/mtkruto@0.226.1": {
+      "integrity": "2da820cc3e211dab3d15f524177f0ce7fc6f24584db4edb65feaebd602640392",
       "dependencies": [
         "jsr:@roj/tgcrypto",
         "jsr:@std/assert@1.0.19",
@@ -109,8 +109,8 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@mtkruto/ige-native@0.1",
-      "jsr:@mtkruto/mtkruto@0.226",
+      "jsr:@mtkruto/ige-native@~0.1.1",
+      "jsr:@mtkruto/mtkruto@~0.226.1",
       "jsr:@std/assert@1",
       "npm:envalid@8"
     ]
